@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Fillo</string>
+    <string name="tagline">Set it. Spend it.\nWatch it fill.</string>
+
+    <!-- Setup -->
+    <string name="setup_intro">Tell Fillo how much you can spend each month. Log every purchase and watch your budget fill up.</string>
+    <string name="setup_edit_title">Your budget</string>
+    <string name="setup_edit_intro">Change your monthly limit or when Fillo should warn you.</string>
+    <string name="monthly_budget">Monthly budget</string>
+    <string name="alert_threshold">Warn me when this much is left</string>
+    <string name="alert_threshold_helper">You\'ll get a notification when your balance gets this close to your limit.</string>
+    <string name="start_filling">Start filling</string>
+    <string name="save_changes">Save changes</string>
+    <string name="clear_all">Clear all spending</string>
+    <string name="clear_all_title">Clear all spending?</string>
+    <string name="clear_all_message">This removes every expense you\'ve logged in every month. Your budget stays the same.</string>
+    <string name="clear">Clear</string>
+    <string name="cancel">Cancel</string>
+    <string name="error_budget">Enter how much you can spend each month</string>
+    <string name="error_threshold">Enter an amount (0 or more)</string>
+    <string name="error_threshold_too_big">This should be less than your budget</string>
+    <string name="all_cleared">All spending cleared</string>
+
+    <!-- Home -->
+    <string name="month_budget">%1$s budget</string>
+    <string name="amount_left">%1$s left</string>
+    <string name="amount_over">%1$s over</string>
+    <string name="spent_of">Spent %1$s of %2$s</string>
+    <string name="stat_budget">Budget</string>
+    <string name="stat_spent">Spent</string>
+    <string name="stat_per_day">Per day</string>
+    <string name="stat_per_day_ended">Days left</string>
+    <string name="where_its_going">Where it\'s going</string>
+    <string name="spending">Spending</string>
+    <string name="no_categories">Nothing spent yet. Your categories will show up here.</string>
+    <string name="empty_title">A fresh month!</string>
+    <string name="empty_body">Tap “Add spending” every time you buy something and your balance updates instantly.</string>
+    <string name="add_spending">Add spending</string>
+    <string name="settings">Budget settings</string>
+    <string name="previous_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="deleted">Spending deleted</string>
+    <string name="undo">Undo</string>
+    <string name="category_amount">%1$s · %2$d%%</string>
+
+    <!-- Alerts -->
+    <string name="alert_low_title">Heads up: almost at your limit</string>
+    <string name="alert_low_body">Only %1$s left of your %2$s %3$s budget.</string>
+    <string name="alert_zero_title">You\'ve reached your limit</string>
+    <string name="alert_zero_body">You\'ve spent your whole %1$s %2$s budget.</string>
+    <string name="alert_over_title">You\'re over budget</string>
+    <string name="alert_over_body">You\'re %1$s over your %2$s %3$s budget.</string>
+    <string name="channel_name">Budget alerts</string>
+    <string name="channel_description">Tells you when you\'re close to or over your monthly limit</string>
+
+    <!-- Expense sheet -->
+    <string name="add_spending_title">Add spending</string>
+    <string name="edit_spending_title">Edit spending</string>
+    <string name="amount">Amount</string>
+    <string name="category">Category</string>
+    <string name="note_hint">What was it for? (optional)</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="error_amount">Enter an amount bigger than 0</string>
+    <string name="after_left">%1$s left after this</string>
+    <string name="after_over">%1$s over budget after this</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="pick_date">When did you spend it?</string>
+
+    <!-- Categories -->
+    <string name="cat_food">Food</string>
+    <string name="cat_transport">Transport</string>
+    <string name="cat_fun">Fun</string>
+    <string name="cat_shopping">Shopping</string>
+    <string name="cat_bills">Bills</string>
+    <string name="cat_health">Health</string>
+    <string name="cat_other">Other</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White glass -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,32a22,22 0,1 1,0 44a22,22 0,1 1,0 -44z" />
+    <!-- Waves -->
+    <group>
+        <clip-path android:pathData="M54,32a22,22 0,1 1,0 44a22,22 0,1 1,0 -44z" />
+        <path
+            android:fillColor="#FF12B8A0"
+            android:pathData="M30,56C37,50.5 43,51.5 49,54.5C56,58 63,52 78,53.5L78,80L30,80Z" />
+        <path
+            android:fillColor="#FF0E9C88"
+            android:pathData="M30,62.5C37,58.5 45,64 53,63C61,62 68,57 78,59.5L78,80L30,80Z" />
+    </group>
+    <!-- Navy ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF14213D"
+        android:strokeWidth="4.2"
+        android:pathData="M54,32a22,22 0,1 1,0 44a22,22 0,1 1,0 -44z" />
+    <!-- Sparkle -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M72.5,27.5Q73.4,33.6 79.5,34.5Q73.4,35.4 72.5,41.5Q71.6,35.4 65.5,34.5Q71.6,33.6 72.5,27.5Z" />
+</vector>

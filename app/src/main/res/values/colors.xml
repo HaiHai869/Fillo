@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fillo brand palette -->
+    <color name="sun">#FFFFD23F</color>
+    <color name="sun_soft">#FFFFEBA3</color>
+    <color name="coral">#FFFF6B5B</color>
+    <color name="coral_soft">#FFFFE3DF</color>
+    <color name="coral_deep">#FFC8412F</color>
+    <color name="teal">#FF12B8A0</color>
+    <color name="teal_dark">#FF0E9C88</color>
+    <color name="teal_soft">#FFD5F3EE</color>
+    <color name="orange">#FFFF9A4D</color>
+    <color name="navy">#FF14213D</color>
+    <color name="cream">#FFFFF6E5</color>
+    <color name="muted">#FF5E6880</color>
+    <color name="track">#FFE8ECF2</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
