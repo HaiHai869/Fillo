@@ -45,48 +45,6 @@ Amounts are shown in Israeli shekels (₪).
 - A JDK to run Gradle (the project's daemon toolchain is Java 25)
 - An Android device or emulator running Android 7.0 or later
 
-### Build
-
-Clone the repository:
-
-```bash
-git clone https://github.com/USERNAME/Fillo.git
-cd Fillo
-```
-
-Set the `ANDROID_HOME` environment variable, or create a `local.properties` file with the path to your SDK:
-
-```properties
-sdk.dir=C\:\\Users\\YOUR_NAME\\AppData\\Local\\Android\\Sdk
-```
-
-Build a debug APK:
-
-```bash
-# Windows
-.\gradlew.bat assembleDebug
-
-# macOS / Linux
-./gradlew assembleDebug
-```
-
-The APK is created at `app/build/outputs/apk/debug/app-debug.apk`.
-
-To install it on a connected device:
-
-```bash
-.\gradlew.bat installDebug
-```
-
-On macOS / Linux use `./gradlew installDebug`.
-
-### Run Tests
-
-```bash
-.\gradlew.bat test
-```
-
-On macOS / Linux use `./gradlew test`.
 
 ## Project Structure
 
